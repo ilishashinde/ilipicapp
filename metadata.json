@@ -1,0 +1,6 @@
+{
+  "name": "ilipic — Image Collage Maker",
+  "description": "Compose editorial photo collages with customizable grid layouts, drag-and-drop framing, film filters, text overlays, and high-resolution export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
